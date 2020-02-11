@@ -1,6 +1,6 @@
 Welcome
 
-INFT is a cash register program. Upon running the code the user is prompted for their float (the amount of money in the cash register at the start of the day).
+INFT Assignment 1 is a cash register program. Upon running the code the user is prompted for their float (the amount of money in the cash register at the start of the day).
 The user then enters a product name, product price, and the amount of cash tendered by a customer.
 The program then prints to the screen the amount of change required by the customer and the balance of the cash in the cash register.
 As milestones are met the program will gain in functionality.
